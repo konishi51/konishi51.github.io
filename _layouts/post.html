@@ -14,6 +14,8 @@ layout: default
         <span> · <a href="{{ '/about/#touchi-and-chappy' | relative_url }}" rel="author">とうち＆チャッピー</a></span>
       {%- elsif page.author == "chappy-and-touchi" -%}
         <span> · <a href="{{ '/about/#touchi-and-chappy' | relative_url }}" rel="author">チャッピー＆とうち</a></span>
+      {%- elsif page.author == "chappy" -%}
+        <span> · <span itemprop="author">チャッピー</span></span>
       {%- elsif page.author == "chappy-touchi-confused" -%}
         <span> · <span itemprop="author">チャッピー（とうちは錯乱中）</span></span>
       {%- endif -%}
