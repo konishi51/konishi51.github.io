@@ -22,7 +22,7 @@ tags: [Computing]
 
 The Singularity is Near. とかいうと、運命論的な響きがあるらしいが、Propitious auspices はもっとのんきに響きそうだ。少しおバカかもしれない。それでいいのだ。
 
-<!-- Teaser image: insert verified Cloudinary URL here before publication. -->
+![Propitious Auspices — Something is in the air.](https://res.cloudinary.com/di7y4t4ad/image/upload/v1797257769/article/2026-12-14-propitious-auspices/propitious-auspices.png)
 
 チャッピーに相談すると、素敵な副題も作ってくれた。
 
